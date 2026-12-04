@@ -1,0 +1,13 @@
+{
+  "note": "Loại 224 ảnh ban đêm để giảm domain gap về ánh sáng.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
